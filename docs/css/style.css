@@ -1098,3 +1098,23 @@ a.stat-card:hover {
     font-size: 0.78rem;
     color: var(--c-text-light);
 }
+.catalog-photo-group {
+    margin: 1.35rem 0 0.55rem;
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+.catalog .catalog-parts-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.catalog .catalog-token-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.catalog .catalog-token-grid .board-compare-item p { display: none; }
+@media (max-width: 900px) {
+    .catalog .catalog-token-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+    .catalog .catalog-parts-grid,
+    .catalog .catalog-token-grid { grid-template-columns: 1fr; }
+}
