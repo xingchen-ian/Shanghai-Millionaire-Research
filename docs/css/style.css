@@ -1092,3 +1092,9 @@ a.stat-card:hover {
     .catalog-fields td { display: block; width: 100%; }
     .catalog-fields th { padding-bottom: 0; }
 }
+
+.catalog .board-compare-item .catalog-photo-credit {
+    margin-top: 0.35rem;
+    font-size: 0.78rem;
+    color: var(--c-text-light);
+}
